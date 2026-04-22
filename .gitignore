@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+*.db
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+# Excluir binarios y secretos de Google
+gog.exe
+*-secret.json
+client_secret_*.json
+service-account.json
+# Logs y archivos temporales
+*.log
+npm-debug.log*
+.DS_Store
