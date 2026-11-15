@@ -2,7 +2,7 @@
 
 OpenWonder es un agente de inteligencia artificial avanzado y personalizable, diseñado para ejecutarse localmente e integrarse con tus servicios diarios como **Google Workspace**, **GitHub** y **Telegram**.
 
-![OpenWonder Display](https://raw.githubusercontent.com/AngelSalazar-dev/WonderAI/main/banner.png) *(Opcional: Añade tu banner aquí)*
+![OpenWonder Display](https://raw.githubusercontent.com/AngelSalazar-dev/WonderAI/main/banner.png)
 
 ## ✨ Características Principales
 
